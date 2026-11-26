@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "circuit": "c17",
+   "inputs": 5,
+   "gates": 6,
+   "faults": 22,
+   "random_coverage": 100.0,
+   "coverage": 100.0,
+   "efficiency": 100.0,
+   "redundant": 0,
+   "aborted": 0,
+   "patterns_before": 5,
+   "patterns": 4,
+   "seconds": 0.0
+  },
+  {
+   "circuit": "adder16",
+   "inputs": 33,
+   "gates": 80,
+   "faults": 226,
+   "random_coverage": 100.0,
+   "coverage": 100.0,
+   "efficiency": 100.0,
+   "redundant": 0,
+   "aborted": 0,
+   "patterns_before": 9,
+   "patterns": 9,
+   "seconds": 0.03
+  },
+  {
+   "circuit": "mult8",
+   "inputs": 16,
+   "gates": 320,
+   "faults": 672,
+   "random_coverage": 98.51190476190476,
+   "coverage": 100.0,
+   "efficiency": 100.0,
+   "redundant": 0,
+   "aborted": 0,
+   "patterns_before": 36,
+   "patterns": 17,
+   "seconds": 0.31
+  },
+  {
+   "circuit": "mult12",
+   "inputs": 24,
+   "gates": 768,
+   "faults": 1584,
+   "random_coverage": 99.0530303030303,
+   "coverage": 100.0,
+   "efficiency": 100.0,
+   "redundant": 0,
+   "aborted": 0,
+   "patterns_before": 54,
+   "patterns": 28,
+   "seconds": 2.3
+  },
+  {
+   "circuit": "rand200",
+   "inputs": 24,
+   "gates": 200,
+   "faults": 448,
+   "random_coverage": 91.29464285714286,
+   "coverage": 96.65178571428571,
+   "efficiency": 99.33035714285714,
+   "redundant": 12,
+   "aborted": 3,
+   "patterns_before": 32,
+   "patterns": 23,
+   "seconds": 9.52
+  },
+  {
+   "circuit": "rand500",
+   "inputs": 40,
+   "gates": 500,
+   "faults": 1080,
+   "random_coverage": 90.74074074074075,
+   "coverage": 96.48148148148148,
+   "efficiency": 97.4074074074074,
+   "redundant": 10,
+   "aborted": 28,
+   "patterns_before": 70,
+   "patterns": 39,
+   "seconds": 99.91
+  }
+ ],
+ "random_1024": 94.72222222222223
+}

@@ -1,5 +1,7 @@
 # Test Pattern Generator and Fault Simulator
 
+![atpg-fault-simulator technical overview](docs/figure.jpg)
+
 **Subject: Digital IC Design (Design for Testability)**
 
 Bit-parallel stuck-at fault simulation, PODEM test generation and test compaction for gate-level circuits.
